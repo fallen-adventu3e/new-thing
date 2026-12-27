@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "IAI",
+  " P ",
+  " A "
+ ],
+ "key": {
+  "I": "minecraft:netherite_ingot",
+  "A": "minecraft:amethyst_block",
+  "P": "minecraft:netherite_pickaxe"
+ },
+ "result": {
+  "id": "godshard:abyss_pickaxe",
+  "count": 1,
+  "components": {
+   "minecraft:enchantments": {
+    "minecraft:efficiency": 5,
+    "minecraft:unbreaking": 3,
+    "minecraft:fortune": 3
+   }
+  }
+ }
+}

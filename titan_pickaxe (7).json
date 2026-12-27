@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "EIE",
+  " P ",
+  " O "
+ ],
+ "key": {
+  "E": "minecraft:emerald_block",
+  "I": "minecraft:netherite_block",
+  "P": "godshard:abyss_pickaxe",
+  "O": "minecraft:crying_obsidian"
+ },
+ "result": {
+  "id": "godshard:titan_pickaxe",
+  "count": 1,
+  "components": {
+   "minecraft:enchantments": {
+    "minecraft:efficiency": 6,
+    "minecraft:unbreaking": 4,
+    "minecraft:fortune": 3,
+    "minecraft:mending": 1
+   }
+  }
+ }
+}

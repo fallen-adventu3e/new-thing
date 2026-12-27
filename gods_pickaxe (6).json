@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "NSN",
+  " P ",
+  " B "
+ ],
+ "key": {
+  "N": "minecraft:nether_star",
+  "S": "godshard:god_shard",
+  "P": "godshard:titan_pickaxe",
+  "B": "minecraft:dragon_breath"
+ },
+ "result": {
+  "id": "godshard:gods_pickaxe",
+  "count": 1,
+  "components": {
+   "minecraft:enchantments": {
+    "minecraft:efficiency": 8,
+    "minecraft:unbreaking": 5,
+    "minecraft:fortune": 4,
+    "minecraft:mending": 1
+   }
+  }
+ }
+}

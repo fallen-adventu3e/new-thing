@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "godshard",
+  "version": "1.2.0",
+  "name": "Осколок и кирки",
+  "environment": "*",
+  "entrypoints": { "main": ["godshard.GodShard"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "26.3", "java": ">=25", "fabric-api": "*" }
+}
